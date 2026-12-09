@@ -1,0 +1,2 @@
+# Testing framework (used in Phase 6 to run automated tests)
+pytest>=8.0.0

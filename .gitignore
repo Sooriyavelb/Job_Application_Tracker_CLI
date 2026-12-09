@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local SQLite database
+jobs.db
+
+# Pytest cache
+.pytest_cache/
